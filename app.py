@@ -401,7 +401,7 @@ XGBoost was compared with a median baseline, Linear Regression and Random Forest
 - Trim level, accident history and seller type are not in the data, so identical-looking cars can still differ in price.
 - Rare or exotic cars are less reliable. This is a learning project, not a professional valuation.
 
-Built by **[Your Name]** | [GitHub](https://github.com/your-username) | [LinkedIn](https://linkedin.com/in/your-profile)
+Built by **Niyamat ali murtaza ** | [GitHub](https://github.com/niyamat-ali) | [LinkedIn](https://linkedin.com/in/niyamat-ali)
 """)
 
 
